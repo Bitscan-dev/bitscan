@@ -57,7 +57,7 @@ It is also built for where Stellar is heading: contracts driven by **autonomous 
 ## Install
 
 ```bash
-git clone https://github.com/Devcyprian/bitscan
+git clone https://github.com/Bitscan-dev/bitscan
 cd bitscan
 cargo install --path .
 bitscan --help
@@ -145,7 +145,7 @@ New rules, false-positive reports and fixture contracts are all welcome. Start w
 
 ## Related
 
-- [Guardrail](https://github.com/Devcyprian/guardrail-contract): an on-chain policy vault for AI agents on Stellar, and the reference for what Bitscan's agent-policy rules look for.
+- [Guardrail](https://github.com/Guardrail-protocol/guardrail-contract): an on-chain policy vault for AI agents on Stellar, and the reference for what Bitscan's agent-policy rules look for.
 
 ## License
 
