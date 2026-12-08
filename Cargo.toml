@@ -1,0 +1,19 @@
+[package]
+name = "bitscan"
+version = "0.1.0"
+edition = "2021"
+description = "Static analysis and resource checker for Soroban contracts, with focus on agent-policy patterns and budget safety"
+license = "MIT"
+
+[[bin]]
+name = "bitscan"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+walkdir = "2"
+regex = "1"
+anyhow = "1"
+colored = "2"
