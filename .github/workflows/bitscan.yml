@@ -1,0 +1,17 @@
+name: Bitscan
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build bitscan
+        run: cargo build --release
+      - name: Scan examples
+        run: ./target/release/bitscan scan ./examples --min-severity warning || true
